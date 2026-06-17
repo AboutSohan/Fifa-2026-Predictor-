@@ -442,7 +442,7 @@ export default function WorldCupPredictor() {
       {/* Header */}
       <div style={{ padding: "32px 24px 18px", maxWidth: 1100, margin: "0 auto" }}>
         <div style={{ display: "flex", alignItems: "baseline", gap: 12, flexWrap: "wrap" }}>
-          <h1 style={{ margin: 0, fontSize: 30, fontWeight: 800, letterSpacing: "-0.02em" }}>
+          <h1 style={{ margin: 0, color: white, fontSize: 30, fontWeight: 800, letterSpacing: "-0.02em" }}>
             FIFA World Cup 2026 <span style={{ color: ACCENT }}>Prediction Engine</span>
           </h1>
         </div>
